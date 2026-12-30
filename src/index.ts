@@ -1,4 +1,4 @@
-import blobToString from './blobToString.ts';
+import blobToString from './blob-to-string.ts';
 
 export type HeadersObject = Record<string, string>;
 
